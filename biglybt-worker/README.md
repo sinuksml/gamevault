@@ -19,3 +19,7 @@ Connect the `sinuksml/gamevault` repository to the existing `gamevault-biglybt` 
 - Deploy command: `npx wrangler deploy`
 
 The `UPSTREAM_URL` and `COOKIE_SECRET` runtime secrets remain configured in Cloudflare and are not stored in GitHub.
+
+## Torrent search
+
+"Search torrents" in the dashboard queries the Internet Archive from the browser and only lists items marked public domain or openly licensed. "Add to BiglyBT" sends the item's official `.torrent` address to BiglyBT, which downloads it itself.

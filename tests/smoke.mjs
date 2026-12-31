@@ -201,6 +201,8 @@ assert.ok(biglyWorker.includes("data-hdelete="),"history must offer delete torre
 assert.ok(biglyWorker.includes("'delete-local-data':true"),"history delete must permanently remove local data");
 assert.ok(!biglyWorker.includes("data-hremove"),"history records must not be removable");
 assert.match(biglyWorker,/id="historyView"/);
+assert.match(biglyWorker,/id="searchView"/);
+assert.ok(biglyWorker.includes("NOT access-restricted-item:true AND (licenseurl:"),"torrent search must stay limited to openly licensed items");
 assert.match(biglyWorker,/Manually removed before completion/);
 assert.match(js,/function plexReconcilePlayback\(/);
 assert.match(js,/watchingMovies/);
